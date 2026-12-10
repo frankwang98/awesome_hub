@@ -8,4 +8,12 @@
 - [具身智能](../embodied-ai/README.md)
 - [历史工程经验](../legacy/README.md)
 
-工程原则：简单设计、明确接口、可验证行为、故障恢复与长期可维护性。版本敏感内容标注环境并定期复核。
+## 基础教育与参考
+
+- [基础教育](../education/README.md)：语言、数学、科学、人文与通识。
+- [英语练习](../education/language/english/practice-lab.md) · [语文练习](../education/language/chinese/practice-lab.md)
+- [开源资源](../../awesome.md) · [工具与 App](../../apps.md)
+
+## 工程原则
+
+简单设计、明确接口、可验证行为、故障恢复与长期可维护性。版本敏感内容标注环境并定期复核。

@@ -12,7 +12,7 @@
 | [Wealth · 财富](docs/wealth/README.md) | 现金流、复利、风险与创造价值 |
 | [Wisdom · 智慧](docs/wisdom/README.md) | 思维模型、经典、历史与决策 |
 | [Relationships · 关系](docs/relationships/README.md) | 信任、沟通、边界与合作 |
-| [Technology · 技术](docs/technology/README.md) | AI、软件工程与机器人 |
+| [Technology · 技术](docs/technology/README.md) | AI、软件工程、机器人与基础教育 |
 
 ## 收录原则
 
@@ -20,10 +20,6 @@
 - 区分科学证据、传统思想、个人经验与待验证假设。
 - 记录来源、适用边界、反例与实践方法。
 - 不把名人观点当作事实，不承诺疗效或投资收益。
-
-## 基础与参考
-
-[通识教育](docs/education/README.md) · [英语练习](docs/education/language/english/practice-lab.md) · [语文练习](docs/education/language/chinese/practice-lab.md) · [历史归档](docs/legacy/README.md) · [开源资源](awesome.md) · [工具与 App](apps.md)
 
 ## 目录与维护
 

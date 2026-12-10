@@ -1,17 +1,29 @@
 - <a href="/awesome_hub/#/">首页 · Awesome Hub</a>
-- **核心知识**
-  - <a href="/awesome_hub/#/docs/health/">Health · 健康</a>
-  - <a href="/awesome_hub/#/docs/wealth/">Wealth · 财富</a>
-  - <a href="/awesome_hub/#/docs/wisdom/">Wisdom · 智慧</a>
-  - <a href="/awesome_hub/#/docs/relationships/">Relationships · 关系</a>
-  - <a href="/awesome_hub/#/docs/technology/">Technology · 技术</a>
-- **基础与参考**
-  - <a href="/awesome_hub/#/docs/education/">通识教育</a>
+- <a href="/awesome_hub/#/docs/health/">Health · 健康</a>
+  - <a href="/awesome_hub/#/docs/health/?id=%E7%9D%A1%E7%9C%A0%E4%B8%8E%E6%81%A2%E5%A4%8D">睡眠与恢复</a>
+  - <a href="/awesome_hub/#/docs/health/?id=%E8%BF%90%E5%8A%A8%E4%B8%8E%E8%90%A5%E5%85%BB">运动与营养</a>
+  - <a href="/awesome_hub/#/docs/health/?id=%E5%BF%83%E7%90%86%E4%B8%8E%E9%A2%84%E9%98%B2">心理与预防</a>
+- <a href="/awesome_hub/#/docs/wealth/">Wealth · 财富</a>
+  - <a href="/awesome_hub/#/docs/wealth/?id=%E4%B8%AA%E4%BA%BA%E8%B4%A2%E5%8A%A1">个人财务</a>
+  - <a href="/awesome_hub/#/docs/wealth/?id=%E6%8A%95%E8%B5%84%E4%B8%8E%E9%A3%8E%E9%99%A9">投资与风险</a>
+  - <a href="/awesome_hub/#/docs/wealth/?id=%E5%88%9B%E9%80%A0%E4%BB%B7%E5%80%BC">创造价值</a>
+- <a href="/awesome_hub/#/docs/wisdom/">Wisdom · 智慧</a>
+  - <a href="/awesome_hub/#/docs/wisdom/?id=%E6%80%9D%E7%BB%B4%E6%A8%A1%E5%9E%8B">思维模型</a>
+  - <a href="/awesome_hub/#/docs/wisdom/?id=%E7%BB%8F%E5%85%B8%E4%B8%8E%E5%8E%86%E5%8F%B2">经典与历史</a>
+  - <a href="/awesome_hub/#/docs/wisdom/?id=%E4%B8%AA%E4%BA%BA%E7%BB%8F%E9%AA%8C">个人经验</a>
+- <a href="/awesome_hub/#/docs/relationships/">Relationships · 关系</a>
+  - <a href="/awesome_hub/#/docs/relationships/?id=%E6%B2%9F%E9%80%9A%E4%B8%8E%E5%86%B2%E7%AA%81">沟通与冲突</a>
+  - <a href="/awesome_hub/#/docs/relationships/?id=%E4%BF%A1%E4%BB%BB%E4%B8%8E%E8%BE%B9%E7%95%8C">信任与边界</a>
+  - <a href="/awesome_hub/#/docs/relationships/?id=%E5%90%88%E4%BD%9C">合作</a>
+- <a href="/awesome_hub/#/docs/technology/">Technology · 技术</a>
+  - <a href="/awesome_hub/#/docs/cpp/">C++ 与软件工程</a>
+  - <a href="/awesome_hub/#/docs/ros2/">ROS / ROS2</a>
+  - <a href="/awesome_hub/#/docs/autonomous-driving/">自动驾驶</a>
+  - <a href="/awesome_hub/#/docs/embodied-ai/">具身智能</a>
+  - <a href="/awesome_hub/#/docs/education/">基础教育</a>
   - <a href="/awesome_hub/#/docs/education/language/english/practice-lab">英语练习</a>
   - <a href="/awesome_hub/#/docs/education/language/chinese/practice-lab">语文练习</a>
   - <a href="/awesome_hub/#/awesome">开源资源</a>
   - <a href="/awesome_hub/#/apps">工具与 App</a>
   - <a href="/awesome_hub/#/docs/legacy/">历史归档</a>
-- **关于**
-  - <a href="/awesome_hub/#/about">收录理念</a>
-  - <a href="/awesome_hub/#/docs/maintenance">内容维护</a>
+- <a href="/awesome_hub/#/about">关于</a>
