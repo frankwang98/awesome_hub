@@ -2,6 +2,8 @@
 
 ## 思维模型
 
+- [减少精神内耗：建立稳定的内在秩序](reducing-mental-rumination.md)
+
 - [大事精明，小事糊涂：决策资源分配原则](decision-resource-allocation.md)
 
 - 奥卡姆剃刀：解释力相当时优先较少假设，不牺牲必要复杂性。
