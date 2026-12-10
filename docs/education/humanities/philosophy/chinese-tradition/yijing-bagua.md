@@ -6,6 +6,10 @@
 
 ## 八卦速查
 
+![八卦结构](assets/yijing-bagua/bagua.svg)
+
+![六十四卦组合](assets/yijing-bagua/hexagram.svg)
+
 | 卦 | 自然象征 |
 | --- | --- |
 | 乾 ☰ | 天 |

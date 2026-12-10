@@ -6,6 +6,8 @@
 
 ## 一个主题的最小闭环
 
+![学习反馈闭环](assets/practice-and-review/learning-loop.svg)
+
 ```text
 读懂一个概念
 ↓

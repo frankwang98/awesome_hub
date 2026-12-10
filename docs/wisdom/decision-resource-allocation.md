@@ -18,6 +18,8 @@
 
 ## 决策四象限
 
+![决策四象限](assets/decision-resource-allocation/decision-matrix.svg)
+
 | 长期影响 | 容易撤销 | 难以撤销 |
 | --- | --- | --- |
 | 大 | 积极试错：学习技能、尝试副业、验证产品 | 深度决策：买房、重大医疗、婚姻与职业选择 |

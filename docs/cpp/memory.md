@@ -41,6 +41,8 @@ delete foo;
 
 ## 智能指针（C++11 起）
 
+![智能指针所有权](assets/memory/ownership.svg)
+
 | 类型 | 特点 | 使用场景 |
 | --- | --- | --- |
 | `std::unique_ptr<T>` | 独占所有权，不可拷贝 | 大多数动态对象的默认选择 |

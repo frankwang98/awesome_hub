@@ -4,6 +4,8 @@
 
 ## 1. 规划的两层架构
 
+![规划架构](assets/planning/planning-flow.svg)
+
 自动驾驶的规划链路通常是这样分工的：
 
 ```

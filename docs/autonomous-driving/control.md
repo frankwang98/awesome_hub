@@ -4,7 +4,13 @@
 
 ## 1. 车辆运动模型（控制的地基）
 
+![自行车模型](assets/control/bicycle-model.svg)
+
+![控制闭环](assets/control/control-loop.svg)
+
 ### Bicycle Model（自行车模型）
+
+[打开车辆运动学实验室](docs/autonomous-driving/assets/control/bicycle-demo.html ':ignore')
 自动驾驶控制最核心的简化模型——把四轮车辆等效为「前后轮连线」的自行车：
 
 - **状态**：`(x, y, θ)`（位置 + 航向角）

@@ -4,6 +4,8 @@
 
 ## 1. 图搜索基础
 
+![搜索算法示意](assets/search-algorithms/search-comparison.svg)
+
 把环境建模成**图**（节点 + 边 + 边代价），路径规划就变成「图上找最优路径」。
 
 ### BFS（广度优先搜索）
@@ -35,6 +37,8 @@
 - **应用**：自动泊车、复杂场景下的路径搜索，是自动驾驶中最实用的搜索类算法之一。
 
 ## 3. RRT 及其变种（随机采样）
+
+![随机树搜索示意](assets/search-algorithms/rrt.svg)
 
 - **RRT（Rapidly-exploring Random Tree）**：随机采样空间，把节点连成树，逐渐探索到目标。
   - 优势：适合高维、复杂环境，探索能力强。

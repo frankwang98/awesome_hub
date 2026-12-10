@@ -21,6 +21,8 @@ t=2s   x=8   y=4   v=5     a=2
 
 ## 2. 曲线表达与插值
 
+![曲线形状示意](assets/trajectory-generation/curve-types.svg)
+
 轨迹的几何基础是一系列平滑曲线：
 
 | 曲线 | 特点 | 典型用途 |
@@ -66,6 +68,8 @@ J = w1·(与参考线的偏差) + w2·(曲率/加速度/jerk 的平方和)
 - **TEB（Timed Elastic Band）**：把轨迹看成一条「带时间刻度的弹性带」，通过优化使时间、曲率、避障综合最优，AGV/移动机器人常用。
 
 ## 5. Frenet 坐标系下的轨迹规划
+
+![Frenet 坐标系](assets/trajectory-generation/frenet.svg)
 
 在结构化道路上，广泛使用 **Frenet 坐标系**（沿参考线的 s 纵向 + 垂直偏移 d 横向）：
 
