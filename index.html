@@ -3,11 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Awesome Hub · 技术工程与通识教育知识库</title>
-  <meta name="description" content="技术工程与通识教育知识库：C++、ROS2、自动驾驶、具身智能，以及语言、数学、科学与人文。">
+  <title>Awesome Hub · 长期知识与智慧库</title>
+  <meta name="description" content="健康、财富、智慧、关系与技术：积累能够改善决策和生活的长期知识。">
   <link rel="icon" href="_media/favicon.svg">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/prismjs@1/themes/prism-tomorrow.css">
+  <style>
+    .markdown-section { max-width: 860px; line-height: 1.8; }
+    .markdown-section h1 { letter-spacing: -.035em; }
+    .markdown-section blockquote { border-left: 3px solid #28766d; background: #f4f8f7; padding: .8rem 1rem; }
+    .sidebar-nav li { margin: 5px 0; }
+    .sidebar-nav strong { color: #64748b; font-size: .85rem; }
+    .markdown-section table { width: 100%; }
+  </style>
 </head>
 <body>
   <div id="app">加载中，请稍候…</div>
@@ -21,9 +29,9 @@
       loadSidebar: true,
       // 让 docs/ros2/README.md 中的 workspace.md 等链接按当前目录解析。
       relativePath: true,
-      subMaxLevel: 3,
+      subMaxLevel: 0,
       search: {
-        placeholder: '搜索知识',
+        placeholder: '搜索长期知识',
         noData: '没有找到结果',
         depth: 3,
         maxAge: 86400000
@@ -32,7 +40,7 @@
       auto2top: true,
       coverpage: false,
       notFoundPage: '_404.md',
-      themeColor: '#4c9aff',
+      themeColor: '#28766d',
       // GitHub Pages 部署在自定义域名的 /awesome_hub/ 子路径。
       basePath: '/awesome_hub/',
       formatUpdated: '{YYYY}/{MM}/{DD} {HH}:{mm}'

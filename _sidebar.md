@@ -1,115 +1,17 @@
-- <a href="/awesome_hub/#/">🏠 首页</a>
-- <a href="/awesome_hub/#/docs/education/">📚 通识教育 · Education Hub</a>
-- <a href="/awesome_hub/#/about">📖 关于本 Hub</a>
-- <a href="/awesome_hub/#/docs/maintenance">🔄 内容维护规范</a>
-- <a href="/awesome_hub/#/docs/deploy">🌍 网页端部署</a>
-- **🚀 C++ 知识库**
-  - <a href="/awesome_hub/#/docs/cpp/">C++ 概览与学习路线</a>
-  - <a href="/awesome_hub/#/docs/cpp/basics">基础语法速查</a>
-  - <a href="/awesome_hub/#/docs/cpp/oop">面向对象编程</a>
-  - <a href="/awesome_hub/#/docs/cpp/memory">内存与指针</a>
-  - <a href="/awesome_hub/#/docs/cpp/stl">STL 标准库</a>
-  - <a href="/awesome_hub/#/docs/cpp/modern">现代 C++（11/14/17/20）</a>
-  - <a href="/awesome_hub/#/docs/cpp/toolchain">编译与构建工具</a>
-  - <a href="/awesome_hub/#/docs/cpp/concurrency">并发与多线程</a>
-  - <a href="/awesome_hub/#/docs/cpp/engineering-practice">工程实践与常用库</a>
-  - <a href="/awesome_hub/#/docs/cpp/library-catalog">C++ 库与资源索引</a>
-  - <a href="/awesome_hub/#/docs/cpp/resources">精选书单与资源</a>
-- **🤖 ROS / ROS2 知识库**
-  - <a href="/awesome_hub/#/docs/ros2/">ROS/ROS2 概览</a>
-  - <a href="/awesome_hub/#/docs/ros2/concepts">ROS2 核心概念</a>
-  - <a href="/awesome_hub/#/docs/ros2/workspace">工作空间与构建</a>
-  - <a href="/awesome_hub/#/docs/ros2/tsa">话题 · 服务 · 动作</a>
-  - <a href="/awesome_hub/#/docs/ros2/tf">TF 坐标变换</a>
-  - <a href="/awesome_hub/#/docs/ros2/urdf">URDF 与建模</a>
-  - <a href="/awesome_hub/#/docs/ros2/launch">Launch 启动文件</a>
-  - <a href="/awesome_hub/#/docs/ros2/ros1-vs-ros2">ROS1 vs ROS2</a>
-  - <a href="/awesome_hub/#/docs/ros2/field-practice">工程实践：通信、传感器与仿真</a>
-  - <a href="/awesome_hub/#/docs/ros2/resources">学习资源导航</a>
-- **🚗 自动驾驶知识库**
-  - <a href="/awesome_hub/#/docs/autonomous-driving/">🚗 自动驾驶总览</a>
-  - 🧭 **规划控制（核心）**
-    - <a href="/awesome_hub/#/docs/autonomous-driving/planning">规划总览</a>
-    - <a href="/awesome_hub/#/docs/autonomous-driving/search-algorithms">搜索算法</a>
-    - <a href="/awesome_hub/#/docs/autonomous-driving/trajectory-generation">轨迹生成</a>
-    - <a href="/awesome_hub/#/docs/autonomous-driving/control">控制</a>
-  - 🛠️ **工程实践**
-    - <a href="/awesome_hub/#/docs/autonomous-driving/engineering">工程架构与工具链</a>
-    - <a href="/awesome_hub/#/docs/autonomous-driving/platforms-and-simulation">平台、仿真与迁移策略</a>
-  - 👁️ **感知（大体流程）**
-    - <a href="/awesome_hub/#/docs/autonomous-driving/perception-overview">感知流程概览</a>
-  - 🤖 **端到端（大体流程）**
-    - <a href="/awesome_hub/#/docs/autonomous-driving/end-to-end">端到端流程概览</a>
-- **🧠 具身智能知识库**
-  - <a href="/awesome_hub/#/docs/embodied-ai/">总览与学习路线</a>
-  - <a href="/awesome_hub/#/docs/embodied-ai/foundations">基础与系统框架</a>
-  - <a href="/awesome_hub/#/docs/embodied-ai/perception">感知与表征</a>
-  - <a href="/awesome_hub/#/docs/embodied-ai/vla">Vision-Language-Action（VLA）</a>
-  - <a href="/awesome_hub/#/docs/embodied-ai/planning-control">任务规划与控制</a>
-  - <a href="/awesome_hub/#/docs/embodied-ai/simulation-data">仿真、数据与 Sim2Real</a>
-  - <a href="/awesome_hub/#/docs/embodied-ai/deployment-evaluation">部署与评测</a>
-- **🔖 收藏清单**
-  - <a href="/awesome_hub/#/awesome">精选 GitHub 仓库</a>
+- <a href="/awesome_hub/#/">首页 · Awesome Hub</a>
+- **核心知识**
+  - <a href="/awesome_hub/#/docs/health/">Health · 健康</a>
+  - <a href="/awesome_hub/#/docs/wealth/">Wealth · 财富</a>
+  - <a href="/awesome_hub/#/docs/wisdom/">Wisdom · 智慧</a>
+  - <a href="/awesome_hub/#/docs/relationships/">Relationships · 关系</a>
+  - <a href="/awesome_hub/#/docs/technology/">Technology · 技术</a>
+- **基础与参考**
+  - <a href="/awesome_hub/#/docs/education/">通识教育</a>
+  - <a href="/awesome_hub/#/docs/education/language/english/practice-lab">英语练习</a>
+  - <a href="/awesome_hub/#/docs/education/language/chinese/practice-lab">语文练习</a>
+  - <a href="/awesome_hub/#/awesome">开源资源</a>
   - <a href="/awesome_hub/#/apps">工具与 App</a>
-- **🗃️ 历史归档**
-  - <a href="/awesome_hub/#/docs/legacy/">旧 Wiki / CSDN 文章</a>
-
-- **📚 通识教育 · 学科导航**
-  - <a href="/awesome_hub/#/docs/education/">🧭 知识地图</a>
-  - <a href="/awesome_hub/#/docs/education/maintenance">🛠️ 内容维护</a>
-  - <a href="/awesome_hub/#/docs/education/project-roadmap">📍 建设路线</a>
-  - **🗣️ Language 语言**
-    - <a href="/awesome_hub/#/docs/education/language/chinese/">Chinese 语文</a>
-    - <a href="/awesome_hub/#/docs/education/language/chinese/curriculum">语文全学段地图</a>
-    - <a href="/awesome_hub/#/docs/education/language/chinese/roadmap">语文学习路径</a>
-    - <a href="/awesome_hub/#/docs/education/language/chinese/reading-argument">现代文阅读：从信息到观点</a>
-    - <a href="/awesome_hub/#/docs/education/language/chinese/classical-poetry">古诗词阅读</a>
-    - <a href="/awesome_hub/#/docs/education/language/chinese/classics/">古诗文篇目与精讲</a>
-      - <a href="/awesome_hub/#/docs/education/language/chinese/classics/curriculum-catalog">课程标准篇目目录</a>
-      - <a href="/awesome_hub/#/docs/education/language/chinese/classics/jingyesi">《静夜思》精讲</a>
-    - <a href="/awesome_hub/#/docs/education/language/chinese/practice">语文练习与解析</a>
-    - <a href="/awesome_hub/#/docs/education/language/chinese/practice-lab">Chinese Practice · 互动练习</a>
-    - <a href="/awesome_hub/#/docs/education/language/english/">English 英语</a>
-    - <a href="/awesome_hub/#/docs/education/language/english/curriculum">英语全学段地图</a>
-    - <a href="/awesome_hub/#/docs/education/language/english/roadmap">英语学习路径</a>
-    - <a href="/awesome_hub/#/docs/education/language/english/sentence-core">英语句子的主干</a>
-    - <a href="/awesome_hub/#/docs/education/language/english/tenses">英语时态</a>
-    - <a href="/awesome_hub/#/docs/education/language/english/practice">英语练习与解析</a>
-    - <a href="/awesome_hub/#/docs/education/language/english/practice-lab">English Practice · 互动练习</a>
-    - <a href="/awesome_hub/#/docs/education/language/english/basic-english-850">Ogden Basic English 850</a>
-  - **📐 Mathematics 数学**
-    - <a href="/awesome_hub/#/docs/education/mathematics/">数学知识地图</a>
-    - <a href="/awesome_hub/#/docs/education/mathematics/curriculum">数学全学段地图</a>
-    - <a href="/awesome_hub/#/docs/education/mathematics/roadmap">数学学习路径</a>
-    - <a href="/awesome_hub/#/docs/education/mathematics/fractions-percent">分数、比例与百分数</a>
-    - <a href="/awesome_hub/#/docs/education/mathematics/functions">函数：理解变化的语言</a>
-    - <a href="/awesome_hub/#/docs/education/mathematics/practice">数学练习与解析</a>
-  - **🔬 Science 科学**
-    - <a href="/awesome_hub/#/docs/education/science/">科学知识地图</a>
-    - <a href="/awesome_hub/#/docs/education/science/physics/">Physics 物理</a>
-    - <a href="/awesome_hub/#/docs/education/science/chemistry/">Chemistry 化学</a>
-    - <a href="/awesome_hub/#/docs/education/science/biology/">Biology 生物</a>
-  - **🏛️ Humanities 人文**
-    - <a href="/awesome_hub/#/docs/education/humanities/">人文知识地图</a>
-    - <a href="/awesome_hub/#/docs/education/humanities/history/">History 历史</a>
-    - <a href="/awesome_hub/#/docs/education/humanities/geography/">Geography 地理</a>
-    - <a href="/awesome_hub/#/docs/education/humanities/literature/">Literature 文学</a>
-    - <a href="/awesome_hub/#/docs/education/humanities/philosophy/">Philosophy 哲学</a>
-    - <a href="/awesome_hub/#/docs/education/humanities/philosophy/chinese-tradition/">中国传统思想与易学</a>
-      - <a href="/awesome_hub/#/docs/education/humanities/philosophy/chinese-tradition/yin-yang-wuxing">阴阳与五行</a>
-      - <a href="/awesome_hub/#/docs/education/humanities/philosophy/chinese-tradition/stems-branches">天干地支与历法</a>
-      - <a href="/awesome_hub/#/docs/education/humanities/philosophy/chinese-tradition/yijing-bagua">周易与八卦</a>
-      - <a href="/awesome_hub/#/docs/education/humanities/philosophy/chinese-tradition/daoism">道家思想</a>
-      - <a href="/awesome_hub/#/docs/education/humanities/philosophy/chinese-tradition/liuqin-shishen">六亲与十神</a>
-  - **🌍 General Knowledge 通识**
-    - <a href="/awesome_hub/#/docs/education/general/">通识知识地图</a>
-    - <a href="/awesome_hub/#/docs/education/general/economics/">Economics 经济</a>
-    - <a href="/awesome_hub/#/docs/education/general/law/">Law 法律</a>
-    - <a href="/awesome_hub/#/docs/education/general/society/">Society 社会</a>
-    - <a href="/awesome_hub/#/docs/education/general/art/">Art 艺术</a>
-    - <a href="/awesome_hub/#/docs/education/general/life/">Life 生活</a>
-  - **🎓 Learning 学习方法**
-    - <a href="/awesome_hub/#/docs/education/learning/">学习路径与复习</a>
-    - <a href="/awesome_hub/#/docs/education/learning/adult-foundations">成年人基础重建路线</a>
-    - <a href="/awesome_hub/#/docs/education/learning/practice-and-review">学习、练习与复习</a>
-    - <a href="/awesome_hub/#/docs/education/templates/knowledge-note">知识条目模板</a>
+  - <a href="/awesome_hub/#/docs/legacy/">历史归档</a>
+- **关于**
+  - <a href="/awesome_hub/#/about">收录理念</a>
+  - <a href="/awesome_hub/#/docs/maintenance">内容维护</a>
