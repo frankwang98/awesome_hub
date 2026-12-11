@@ -2,6 +2,8 @@
 
 ## 思维模型
 
+- [AI 时代的工作方式：从执行到判断](working-in-the-ai-era.md)
+
 - [减少精神内耗：建立稳定的内在秩序](reducing-mental-rumination.md)
 
 - [大事精明，小事糊涂：决策资源分配原则](decision-resource-allocation.md)
