@@ -15,6 +15,8 @@
     .sidebar-nav li { margin: 5px 0; }
     .sidebar-nav strong { color: #64748b; font-size: .85rem; }
     .markdown-section table { width: 100%; }
+    .author-tools { display: flex; justify-content: flex-end; margin-bottom: 1rem; }
+    .author-tools button { font: inherit; font-size: .85rem; color: #28766d; background: transparent; border: 1px solid currentColor; border-radius: 4px; padding: .35rem .7rem; cursor: pointer; }
   </style>
 </head>
 <body>
@@ -36,6 +38,48 @@
         depth: 3,
         maxAge: 86400000
       },
+      plugins: [
+        function (hook, vm) {
+          let markdown = '';
+          let renderedRoute = '';
+          function authorEnabled() {
+            const query = location.hash.split('?')[1] || '';
+            return new URLSearchParams(query).has('author');
+          }
+          function renderTools() {
+            const article = document.querySelector('.markdown-section');
+            if (!article) return;
+            article.querySelector('.author-tools')?.remove();
+            if (!authorEnabled() || !markdown || renderedRoute !== vm.route.path) return;
+            const tools = document.createElement('div');
+            tools.className = 'author-tools';
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.textContent = '复制 Markdown';
+            button.addEventListener('click', async function () {
+              try {
+                await navigator.clipboard.writeText(markdown);
+                button.textContent = '已复制';
+              } catch (error) {
+                button.textContent = '复制失败，请重试';
+              }
+              setTimeout(() => { button.textContent = '复制 Markdown'; }, 1800);
+            });
+            tools.appendChild(button);
+            article.prepend(tools);
+          }
+          hook.beforeEach(function (content) {
+            markdown = content;
+            renderedRoute = vm.route.path;
+            return content;
+          });
+          hook.doneEach(renderTools);
+          window.addEventListener('hashchange', function () {
+            if (!authorEnabled()) document.querySelector('.author-tools')?.remove();
+            else if (renderedRoute === vm.route.path) renderTools();
+          });
+        }
+      ],
       maxLevel: 4,
       auto2top: true,
       coverpage: false,
