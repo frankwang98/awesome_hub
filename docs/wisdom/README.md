@@ -2,6 +2,11 @@
 
 ## 思维模型
 
+- [无效成长：如何避免在勤奋中荒废人生](illusion-of-progress.md)
+- [长期主义](long-termism.md)（待研究）
+- [奥卡姆剃刀与简化生活](occams-razor-in-life.md)（待研究）
+- [幸福与生活](happiness-and-life.md)（待研究）
+
 - [AI 时代的工作方式：从执行到判断](working-in-the-ai-era.md)
 
 - [减少精神内耗：建立稳定的内在秩序](reducing-mental-rumination.md)
