@@ -21,6 +21,7 @@
   - <a href="/awesome_hub/#/docs/autonomous-driving/">自动驾驶</a>
   - <a href="/awesome_hub/#/docs/embodied-ai/">具身智能</a>
   - <a href="/awesome_hub/#/docs/education/">基础教育</a>
+  - <a href="/awesome_hub/#/docs/education/language/english/situational-english/">场景英语 · 30天课程</a>
   - <a href="/awesome_hub/#/docs/education/language/english/practice-lab">英语练习</a>
   - <a href="/awesome_hub/#/docs/education/language/chinese/practice-lab">语文练习</a>
   - <a href="/awesome_hub/#/awesome">开源资源</a>

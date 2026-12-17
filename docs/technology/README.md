@@ -11,6 +11,7 @@
 ## 基础教育与参考
 
 - [基础教育](../education/README.md)：语言、数学、科学、人文与通识。
+- [场景英语：30天课程](../education/language/english/situational-english/README.md)
 - [英语练习](../education/language/english/practice-lab.md) · [语文练习](../education/language/chinese/practice-lab.md)
 - [开源资源](../../awesome.md) · [工具与 App](../../apps.md)
 

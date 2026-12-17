@@ -39,7 +39,7 @@
 
 ## 知识域
 
-- Language：Chinese / English
+- Language：[Chinese 语文](language/chinese/README.md) / [English 英语](language/english/README.md) · [30天场景英语](language/english/situational-english/README.md)
 - Mathematics：概念、定理、方法、例题与数学思想
 - [Science 科学](science/README.md)：Physics / Chemistry / Biology
 - [Humanities 人文](humanities/README.md)：History / Geography / Literature / Philosophy

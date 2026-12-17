@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 310" role="img" aria-labelledby="title desc">
+<title id="title">Airport journey · 机场出行流程</title><desc id="desc">Departure: check-in, security, gate and boarding. Arrival: immigration, baggage claim, exit. Actual procedures may vary.</desc>
+<rect width="840" height="310" rx="16" fill="#f1f7f8"/>
+<g font-family="system-ui, sans-serif" fill="#245b57">
+<text x="30" y="33" font-size="16" font-weight="700">DEPARTURE · 出发</text><text x="30" y="185" font-size="16" font-weight="700">ARRIVAL · 到达</text>
+</g>
+<g fill="#fff" stroke="#9cbebc" stroke-width="1.5">
+<rect x="30" y="50" width="230" height="90" rx="12"/><rect x="305" y="50" width="230" height="90" rx="12"/><rect x="580" y="50" width="230" height="90" rx="12"/>
+<rect x="30" y="202" width="230" height="80" rx="12"/><rect x="305" y="202" width="230" height="80" rx="12"/><rect x="580" y="202" width="230" height="80" rx="12"/>
+</g>
+<g font-family="system-ui, sans-serif" text-anchor="middle"><g font-size="20" font-weight="700" fill="#214d51"><text x="145" y="86">Check-in</text><text x="420" y="86">Security</text><text x="695" y="86">Gate &amp; boarding</text><text x="145" y="235">Immigration</text><text x="420" y="235">Baggage claim</text><text x="695" y="235">Exit</text></g>
+<g font-size="16" fill="#466a70"><text x="145" y="114">值机 / 托运</text><text x="420" y="114">安检</text><text x="695" y="114">登机口 / 登机</text><text x="145" y="260">入境检查</text><text x="420" y="260">领取行李</text><text x="695" y="260">离开机场</text></g></g>
+<g fill="none" stroke="#28766d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M267 95 H298 M290 89 L298 95 L290 101 M542 95 H573 M565 89 L573 95 L565 101 M267 242 H298 M290 236 L298 242 L290 248 M542 242 H573 M565 236 L573 242 L565 248"/></g>
+</svg>
