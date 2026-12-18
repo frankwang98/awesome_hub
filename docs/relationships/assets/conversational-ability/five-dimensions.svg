@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="490" viewBox="0 0 720 490" role="img" aria-labelledby="title desc">
+<title id="title">可聊性的五维能力模型</title><desc id="desc">知识广度、生活经历、独立思考、表达能力和理解他人共同支持有效交流。</desc>
+<rect x="1" y="1" width="718" height="488" rx="24" fill="#f8fafc" stroke="#dbe5ee" stroke-width="2"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#18384b">
+<text x="360" y="36" font-size="22" font-weight="700">可聊性的五维能力模型</text>
+<g stroke="#92a8b7" stroke-width="2.5" stroke-dasharray="6 6">
+<path d="M360 245V114"/><path d="M360 245L573 175"/><path d="M360 245L492 392"/><path d="M360 245L228 392"/><path d="M360 245L147 175"/>
+</g>
+<circle cx="360" cy="245" r="78" fill="#e0eff4" stroke="#31798a" stroke-width="2.5"/>
+<text x="360" y="240" font-size="27" font-weight="700">可聊性</text><text x="360" y="268" font-size="17" fill="#496779">建立有效交流</text>
+<rect x="264" y="59" width="192" height="74" rx="14" fill="#ffffff" stroke="#a8b9c6" stroke-width="1.5"/><text x="360" y="91" font-size="23" font-weight="650">知识广度</text><text x="360" y="117" font-size="16" fill="#496779">有内容</text>
+<rect x="480" y="137" width="192" height="74" rx="14" fill="#ffffff" stroke="#a8b9c6" stroke-width="1.5"/><text x="576" y="169" font-size="23" font-weight="650">生活经历</text><text x="576" y="195" font-size="16" fill="#496779">有故事</text>
+<rect x="396" y="362" width="192" height="74" rx="14" fill="#ffffff" stroke="#a8b9c6" stroke-width="1.5"/><text x="492" y="394" font-size="23" font-weight="650">独立思考</text><text x="492" y="420" font-size="16" fill="#496779">有见解</text>
+<rect x="132" y="362" width="192" height="74" rx="14" fill="#ffffff" stroke="#a8b9c6" stroke-width="1.5"/><text x="228" y="394" font-size="23" font-weight="650">表达能力</text><text x="228" y="420" font-size="16" fill="#496779">讲得清</text>
+<rect x="48" y="137" width="192" height="74" rx="14" fill="#ffffff" stroke="#a8b9c6" stroke-width="1.5"/><text x="144" y="169" font-size="23" font-weight="650">理解他人</text><text x="144" y="195" font-size="16" fill="#496779">接得住</text>
+<text x="360" y="467" font-size="14" fill="#607d8b">实践框架 · 非标准心理学测量工具</text>
+</g></svg>

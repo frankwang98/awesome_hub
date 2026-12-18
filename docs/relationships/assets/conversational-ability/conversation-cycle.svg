@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+<title id="title">自然的聊天循环</title><desc id="desc">提问主动了解、倾听捕捉信息、分享表达自己、延伸建立连接，形成双向交流。</desc>
+<rect x="1" y="1" width="718" height="398" rx="24" fill="#f8fafc" stroke="#dbe5ee" stroke-width="2"/>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#849eae"/></marker></defs>
+<g fill="none" stroke="#849eae" stroke-width="2.5" marker-end="url(#arr)">
+<path d="M451 58Q570 58 590 136"/><path d="M590 238Q568 334 460 334"/><path d="M269 334Q150 334 130 238"/><path d="M130 136Q150 58 260 58"/>
+</g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#18384b">
+<circle cx="360" cy="200" r="70" fill="#e4edf1" stroke="#9ab1bf" stroke-dasharray="5 4" stroke-width="1.5"/>
+<text x="360" y="194" font-size="23" font-weight="700">双向交流</text><text x="360" y="219" font-size="16" fill="#496779">共同创造话题</text>
+<rect x="270" y="22" width="180" height="72" rx="14" fill="#ffffff" stroke="#3b82c4" stroke-width="2"/><text x="360" y="54" font-size="23" font-weight="650">提问</text><text x="360" y="79" font-size="16" fill="#496779">主动了解</text>
+<rect x="500" y="151" width="180" height="72" rx="14" fill="#ffffff" stroke="#218a76" stroke-width="2"/><text x="590" y="183" font-size="23" font-weight="650">倾听</text><text x="590" y="208" font-size="16" fill="#496779">捕捉信息</text>
+<rect x="270" y="298" width="180" height="72" rx="14" fill="#ffffff" stroke="#b77d26" stroke-width="2"/><text x="360" y="330" font-size="23" font-weight="650">分享</text><text x="360" y="355" font-size="16" fill="#496779">表达自己</text>
+<rect x="40" y="151" width="180" height="72" rx="14" fill="#ffffff" stroke="#8260b3" stroke-width="2"/><text x="130" y="183" font-size="23" font-weight="650">延伸</text><text x="130" y="208" font-size="16" fill="#496779">建立连接</text>
+</g></svg>
